@@ -32,11 +32,12 @@ Over the course of the project, I:
   
 ## What code was merged
 
+Cormas is Open source framework that is plugin based and has plugin based architecture. My code is in the separated repository which can be loaded as plugin.
 - 
 
 ---
 
 ## Documentation  
 
-- 
+### Tutorial – How to start the project
  
