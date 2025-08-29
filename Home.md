@@ -2,6 +2,8 @@
 
 This project extends the **Cormas platform** with generic support for **serious games**, enabling players to interact directly with the environment and autonomous agents. By introducing “playable” components into Cormas, the project demonstrates how an **agent-based modeling platform** can serve as a flexible foundation for **participatory serious games**.  
 
+Bigger introduction was written here: [link to introduction page](https://github.com/jodz4k/cormas-gaming/wiki/Introduction)
+
 ---
 
 ## Goal  
