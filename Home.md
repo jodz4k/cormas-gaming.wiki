@@ -59,4 +59,22 @@ Cormas is Open source framework that is plugin based and has plugin based archit
 ## Documentation  
 
 ### Tutorial – How to start the project
- 
+
+#### Running the Server  
+
+1. Open the Pharo image with all project classes loaded.  
+
+2. In a Playground, run:  
+
+```smalltalk
+CMGameHttpServer new start.
+```
+And if you want to have a transcript of the server responses, run:
+
+```smalltalk
+Transcript open.
+```
+After that, open your web browser and go to:
+
+http://localhost:9090/home
+
